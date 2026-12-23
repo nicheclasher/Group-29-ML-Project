@@ -1,0 +1,9 @@
+stage,model,train_mae,val_mae
+F25_fit_regime,Underfit (DT depth=2),30.832041398720502,30.882514577953838
+F25_fit_regime,Overfit (DT depth=None),0.08343578931561257,20.62898629318602
+F25_fit_regime,"Balanced (DT d=10, leaf=5)",18.175510640475398,21.886422137050705
+F26_remediation,Before: DT (depth=None),0.08343578931561257,20.62898629318602
+F26_remediation,"After: DT (d=10, leaf=10)",19.224633270145585,21.886207997221486
+F26_remediation,"After: GBR (n=80, d=5)",16.6545537194771,18.930949071690417
+F26_remediation,"Before: KNN (k=3, unscaled)",18.34116490681966,27.28398831685384
+F26_remediation,"After: KNN (k=3, scaled)",13.68504524230957,20.243069966634113
