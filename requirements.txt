@@ -1,0 +1,7 @@
+packages used:
+numpy
+pandas
+matplotlib
+seaborn
+sklearn
+nbdformat

@@ -1,0 +1,17 @@
+stage,model,alpha,l1_ratio,val_mae
+day2_elasticnet,ElasticNet_a0.01_l1_0.1,0.01,0.1,23.33234946787609
+day2_elasticnet,ElasticNet_a0.01_l1_0.3,0.01,0.3,23.28018773242301
+day2_elasticnet,ElasticNet_a0.01_l1_0.7,0.01,0.7,23.159225349763105
+day2_elasticnet,ElasticNet_a0.01_l1_0.9,0.01,0.9,23.094521805898566
+day2_elasticnet,ElasticNet_a0.1_l1_0.1,0.1,0.1,24.93817727674703
+day2_elasticnet,ElasticNet_a0.1_l1_0.3,0.1,0.3,24.654939358475186
+day2_elasticnet,ElasticNet_a0.1_l1_0.7,0.1,0.7,23.973417164383896
+day2_elasticnet,ElasticNet_a0.1_l1_0.9,0.1,0.9,23.56567822433542
+day2_elasticnet,ElasticNet_a1.0_l1_0.1,1.0,0.1,29.596419407823426
+day2_elasticnet,ElasticNet_a1.0_l1_0.3,1.0,0.3,29.25622290613372
+day2_elasticnet,ElasticNet_a1.0_l1_0.7,1.0,0.7,28.228852866255988
+day2_elasticnet,ElasticNet_a1.0_l1_0.9,1.0,0.9,27.257579697207763
+day2_elasticnet,ElasticNet_a10.0_l1_0.1,10.0,0.1,34.05720936363205
+day2_elasticnet,ElasticNet_a10.0_l1_0.3,10.0,0.3,34.253339110347
+day2_elasticnet,ElasticNet_a10.0_l1_0.7,10.0,0.7,34.4430265791288
+day2_elasticnet,ElasticNet_a10.0_l1_0.9,10.0,0.9,34.39306753140592

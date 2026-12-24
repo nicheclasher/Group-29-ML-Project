@@ -1,0 +1,7 @@
+stage,model,feature_set,scaler,k,train_mae,val_mae
+day2_knn,KNN_k3_standard,original,standard,3,9.4840822224161,14.224217917117425
+day2_knn,KNN_k5_standard,original,standard,5,11.469777185836787,14.421183943696372
+day2_knn,KNN_k12_standard,original,standard,12,13.83183810180993,15.185526004314847
+day2_knn,KNN_k3_none,original,none,3,12.590136072182332,19.043410828557537
+day2_knn,KNN_k5_none,original,none,5,15.506846131767867,19.619607143405503
+day2_knn,KNN_k12_none,original,none,12,19.18889289967502,21.063450696338627

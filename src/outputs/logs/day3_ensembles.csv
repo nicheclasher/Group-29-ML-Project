@@ -1,0 +1,5 @@
+stage,model,val_mae_mean,val_mae_std
+day3_ensembles,DecisionTree_d10,20.256359686545007,0.10232256739552964
+day3_ensembles,Bagging_DT,19.054914195705308,0.1504298905419661
+day3_ensembles,RandomForest,15.157451958350046,0.17342401604043256
+day3_ensembles,GradientBoosting,18.137821866950585,0.14070638024991566

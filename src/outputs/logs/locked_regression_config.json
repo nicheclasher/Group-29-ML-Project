@@ -1,0 +1,36 @@
+{
+  "winner": {
+    "model": "RandomForest",
+    "joblib_path": "outputs/models/regression_winner.joblib",
+    "preprocessing": {
+      "feature_set": "original",
+      "scaler": "standard",
+      "rare_frequency": 0.01,
+      "cap_outliers": false,
+      "missing_indicator": false
+    },
+    "cv_val_mae_mean": 18.513040181922207,
+    "cv_val_mae_std": 0.4919241472104782,
+    "cv_val_rmse_mean": 25.82752967429829,
+    "cv_val_r2_mean": 0.6654617339748801,
+    "seed": 2055,
+    "train_rows_used": 10000
+  },
+  "runner_up": {
+    "model": "GradientBoosting",
+    "joblib_path": "outputs/models/regression_runner_up.joblib",
+    "preprocessing": {
+      "feature_set": "engineered",
+      "scaler": "standard",
+      "rare_frequency": 0.01,
+      "cap_outliers": true,
+      "missing_indicator": true
+    },
+    "cv_val_mae_mean": 18.687794252071566,
+    "cv_val_mae_std": 0.32883690477499555,
+    "cv_val_rmse_mean": 24.92842693523475,
+    "cv_val_r2_mean": 0.6883390753300187,
+    "seed": 2055,
+    "train_rows_used": 10000
+  }
+}
