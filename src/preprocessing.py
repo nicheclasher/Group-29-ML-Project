@@ -20,9 +20,6 @@ CAT_COLS = [
     "MarketSegment", "DistributionChannel",
     "ReservedRoomType", "CustomerType"
 ]
-
-# Cap selected numerical outliers using training-fold statistics
-
 class IQRCapper(BaseEstimator, TransformerMixin):
 
     def __init__(self, indices=(0,), factor=1.5):
@@ -85,7 +82,7 @@ def add_booking_features(X):
         "day": X["ArrivalDateDayOfMonth"]
     }, errors="coerce")
 
-    dow = arrival.dt.day_of_week
+    dow = arrival.dt.dayofweek
 
     X["arrival_dow_sin"] = np.sin(2 * np.pi * dow / 7)
     X["arrival_dow_cos"] = np.cos(2 * np.pi * dow / 7)
