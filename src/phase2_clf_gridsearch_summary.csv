@@ -1,7 +1,7 @@
 Family,Best Macro F1,Best Params,Mean Fit Time (s),Failed Runs
-GradientBoosting,0.762142675263163,"{'model__learning_rate': 0.1, 'model__max_depth': 5, 'model__n_estimators': 100}",0.8349703947703043,0
-DecisionTree,0.7441104988177454,"{'model__max_depth': 12, 'model__min_samples_leaf': 15}",0.051167567571004234,0
-LinearSVC,0.7421393413749265,{'model__C': 1.0},0.06354959805806477,0
-LogisticRegression,0.7404084693382998,"{'model__C': 10.0, 'model__penalty': 'l1', 'model__solver': 'liblinear'}",0.7371741930643717,0
-RandomForest,0.7350008072967406,"{'model__max_depth': None, 'model__max_features': 'sqrt', 'model__n_estimators': 200}",0.8843820889790853,0
-KNN,0.7089630764262441,"{'model__n_neighbors': 21, 'model__p': 1, 'model__weights': 'distance'}",0.03246148427327474,0
+GradientBoosting,0.762142675263163,"{'model__learning_rate': 0.1, 'model__max_depth': 5, 'model__n_estimators': 100}",0.9403785864512125,0
+DecisionTree,0.7441104988177454,"{'model__max_depth': 12, 'model__min_samples_leaf': 15}",0.06408913930257161,0
+LinearSVC,0.7421393413749265,{'model__C': 1.0},0.0873733361562093,0
+LogisticRegression,0.7404084693382998,"{'model__C': 10.0, 'model__penalty': 'l1', 'model__solver': 'liblinear'}",0.9179460207621256,0
+RandomForest,0.7350008072967406,"{'model__max_depth': None, 'model__max_features': 'sqrt', 'model__n_estimators': 200}",1.0860521793365479,0
+KNN,0.7089630764262441,"{'model__n_neighbors': 21, 'model__p': 1, 'model__weights': 'distance'}",0.07314268747965495,0
