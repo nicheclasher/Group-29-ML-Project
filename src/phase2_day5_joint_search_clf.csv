@@ -1,0 +1,4 @@
+Family,Best Macro F1,Train Macro F1,Gap (Train - Val),Best Params
+RandomForest,0.7742328796207533,0.8615213338275218,0.08728845420676856,"{'model__class_weight': 'balanced', 'model__max_depth': None, 'model__min_samples_leaf': 5, 'model__n_estimators': 200}"
+LogisticRegression,0.7404084693382998,0.7581988597035441,0.017790390365244213,"{'model__C': 10.0, 'model__class_weight': None, 'model__penalty': 'l1', 'model__solver': 'liblinear'}"
+KNN,0.6999132913310074,0.9994386123343825,0.29952532100337503,"{'model__n_neighbors': 31, 'model__p': 1, 'model__weights': 'distance'}"
